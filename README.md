@@ -19,7 +19,7 @@ Levo o dado da origem à decisão: integro as fontes, estruturo as camadas **Bro
 
 ## Alguns resultados
 
-| | |
+| Resultado | Como |
 |---|---|
 | ⚡ Refresh de **3 horas para 15 minutos** | DAX Studio, remodelagem e atualização incremental |
 | 🤖 Entregas de **3 dias para 20 minutos** | framework com IA que gera projetos Power BI padronizados |
