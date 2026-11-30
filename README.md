@@ -2,7 +2,7 @@
 
 ### Analista de BI Sênior | Analytics Engineer
 
-Levo o dado da origem à decisão: integro as fontes, estruturo as camadas **Bronze, Silver e Gold**, modelo em **star schema** e entrego no **Power BI** um número em que a área confia, com a leitura pronta para quem decide.
+Construo soluções de dados de ponta a ponta: **pipelines e Lakehouse** em arquitetura Medallion, **modelos de dados testados** com dbt e SQL, **dashboards e análises** que explicam o porquê do número, **agentes de IA** que respondem perguntas de negócio e **automações** que tiram o trabalho manual da operação. A ferramenta muda conforme o problema; o objetivo é sempre um dado confiável e uma decisão mais rápida.
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-danielresende23.github.io-7C3AED?style=for-the-badge)](https://danielresende23.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-daniel--resend-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-resend/)
