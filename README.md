@@ -1,62 +1,100 @@
-# 👋 Olá, eu sou Daniel Resende
+# Olá, eu sou o Daniel Resende 👋
 
-### Analista de Dados | Consultor de BI | Power BI | SQL | Python | Business Intelligence
+### Analista de BI Sênior | Analytics Engineer
 
-> Transformo dados em dashboards, indicadores e análises estratégicas para apoiar decisões de negócio.
+Levo o dado da origem à decisão: integro as fontes, estruturo as camadas **Bronze, Silver e Gold**, modelo em **star schema** e entrego no **Power BI** um número em que a área confia, com a leitura pronta para quem decide.
 
-Sou profissional da área de dados com foco em **Business Intelligence, análise de negócios, construção de dashboards executivos e desenvolvimento de soluções orientadas por dados**.
-
-Atuo conectando dados ao contexto do negócio, criando análises claras, visuais e acionáveis para áreas comerciais, operacionais, financeiras e estratégicas.
-
----
-
-## 🚀 Sobre mim
-
-- 📊 Atuo com **Power BI, SQL, DAX, Power Query e Python**
-- 📈 Desenvolvo dashboards executivos, comerciais, financeiros e operacionais
-- 🧠 Tenho foco em **análise de negócios, KPIs e tomada de decisão baseada em dados**
-- 🛠️ Trabalho com tratamento de dados, modelagem, ETL e automação de processos
-- 🎯 Busco transformar dados complexos em análises simples, visuais e estratégicas
-- 🤖 Tenho interesse em **Inteligência Artificial aplicada a BI, automação e engenharia de dados**
-- 🌎 Inglês intermediário
-- 🎓 Formação em Análise e Desenvolvimento de Sistemas
+[![Portfólio](https://img.shields.io/badge/Portfólio-danielresende23.github.io-7C3AED?style=for-the-badge)](https://danielresende23.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-daniel--resend-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-resend/)
 
 ---
 
-## 💼 O que eu faço
+## Sobre mim
 
-- Construção de dashboards no Power BI
-- Criação de indicadores e KPIs estratégicos
-- Desenvolvimento de medidas DAX
-- Modelagem de dados
-- Tratamento e transformação de dados com Power Query
-- Consultoria em BI e análise de negócios
-- Storytelling com dados para apresentações executivas
-- Automação de processos com Power Automate e Power Apps
-- Integração e análise de dados com SQL e Python
+- **4 anos em dados.** Comecei na indústria (manutenção e logística), passei pelo BI comercial de uma transportadora e hoje estou numa consultoria de dados.
+- **Mais de 100 projetos para mais de 40 clientes** de diversos segmentos, inclusive empresas com times nos EUA e na Europa. Liderança técnica de mais de 40 projetos com as áreas de negócio.
+- **Ponta a ponta:** requisitos e KPIs com as áreas, SQL, Data Lake e Lakehouse em arquitetura Medallion (Microsoft Fabric e Databricks), modelo semântico e narrativa de dados para gestores e diretoria.
+- **BI como código:** PBIP e TMDL no Git, pull request, testes e reconciliação antes de publicar.
+- **IA no desenvolvimento:** uso Claude Code e Copilot no dia a dia, com regras de projeto, testes e revisão humana. IA acelera, teste garante.
 
----
+## Alguns resultados
 
-## 🧰 Tecnologias e ferramentas
-
-<div align="left">
-  <img align="center" alt="Power BI" height="45" width="45" src="https://img.icons8.com/color/48/power-bi.png"/>
-  <img align="center" alt="SQL" height="45" width="45" src="https://img.icons8.com/color/48/sql.png"/>
-  <img align="center" alt="Python" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-  <img align="center" alt="PostgreSQL" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-plain.svg"/>
-  <img align="center" alt="SQL Server" height="45" width="45" src="https://img.icons8.com/color/48/microsoft-sql-server.png"/>
-  <img align="center" alt="Excel" height="45" width="45" src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png"/>
-  <img align="center" alt="Figma" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"/>
-  <img align="center" alt="HTML" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"/>
-  <img align="center" alt="CSS" height="45" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"/>
-</div>
+| | |
+|---|---|
+| ⚡ Refresh de **3 horas para 15 minutos** | DAX Studio, remodelagem e atualização incremental |
+| 🤖 Entregas de **3 dias para 20 minutos** | framework com IA que gera projetos Power BI padronizados |
+| 🔁 **Mais de 30 relatórios migrados** | de Excel, Tableau e Looker para o Power BI, com reconciliação dos números |
+| 🎓 Projeto de educação com **123 de 124 indicadores homologados** | Databricks e Power BI, captação, matrícula e retenção de uma pós-graduação online |
+| 👥 **Mais de 50 usuários treinados** | Power BI, Copilot e automações |
+| 🏆 **Bicampeão** do desafio de Power BI da Xperiun | data storytelling |
 
 ---
 
-## 📊 Principais áreas de atuação
+## Projetos em destaque
 
-```text
-Business Intelligence  |  Data Analytics  |  Power BI
-DAX                    |  SQL             |  Python
-ETL                    |  Data Modeling   |  Dashboards Executivos
-Automação              |  Storytelling    |  Análise de Negócios
+Série **Além do Dashboard**: cada projeto parte de um problema de negócio, usa dados públicos ou fictícios e vai até a decisão.
+
+| Projeto | O problema | Stack |
+|---|---|---|
+| [**edu-analytics-medallion**](https://github.com/DanielResende23/edu-analytics-medallion) | Educação, da captação à evasão: quais sinais do 1º mês antecipam a saída do aluno | dbt, BigQuery, DuckDB, Airflow, Power BI (PBIP/TMDL), GitHub Actions |
+| [**fabric-lakehouse-medallion**](https://github.com/DanielResende23/fabric-lakehouse-medallion) | Quanto um marketplace perde com cancelamento, falta de estoque e atraso | Microsoft Fabric, PySpark, Delta, Direct Lake, deployment pipelines |
+| [**databricks-delta-unity-catalog**](https://github.com/DanielResende23/databricks-delta-unity-catalog) | Pipeline incremental de 3 a 4 milhões de corridas por mês, com portão de qualidade | Databricks, Lakeflow, Auto Loader, Unity Catalog, Asset Bundles |
+| [**semantic-model-ai-agent**](https://github.com/DanielResende23/semantic-model-ai-agent) | Detectar a semana em que a perda saiu do padrão e alertar quem age | Fabric, modelo AI-ready, Data Agent, Copilot, Teams |
+| [**dbt-marketing-analytics**](https://github.com/DanielResende23/dbt-marketing-analytics) | ROAS confiável a partir dos exports brutos de mídia e CRM | dbt, DuckDB, Google Ads, Meta Ads, GA4, CRM |
+| [**cx-performance-analytics**](https://github.com/DanielResende23/cx-performance-analytics) | Weekly review de atendimento: causa raiz, forecast e capacity | SQL (DuckDB), Python, forecast com backtest |
+| [**kpi-rag-agent**](https://github.com/DanielResende23/kpi-rag-agent) | Agente que responde a liderança com o número e a fonte | Python, RAG, SQL, Gemini e OpenAI |
+| [**nc-ocorrencias**](https://github.com/DanielResende23/nc-ocorrencias) | Onde cada ocorrência de entrega é aberta, tratada e respondida | Power Apps, Dataverse, Power Automate |
+
+Dashboards, cases e o passo a passo de cada projeto estão no [**portfólio**](https://danielresende23.github.io/Portfolio/).
+
+---
+
+## Stack
+
+**BI e modelagem**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-555555?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power_Query_(M)-555555?style=flat-square)
+![PBIP / TMDL](https://img.shields.io/badge/PBIP_/_TMDL-555555?style=flat-square)
+![Star schema](https://img.shields.io/badge/Star_schema-555555?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+**Dados e engenharia**
+
+![SQL](https://img.shields.io/badge/SQL-555555?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat-square)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+**IA e automação**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Copilot Studio](https://img.shields.io/badge/Copilot_Studio-555555?style=flat-square)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
+![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=flat-square&logo=powerapps&logoColor=white)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square)
+
+**Versionamento e trabalho em time**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![Scrum / Kanban](https://img.shields.io/badge/Sprints_e_Kanban-555555?style=flat-square)
+
+---
+
+## Como eu trabalho
+
+1. **Entendo o problema** com as áreas: qual decisão o número apoia e a regra escrita de cada KPI.
+2. **Confiro o dado na origem** antes de modelar: grão, chaves e lacunas.
+3. **Construo em camadas, com testes:** a regra de negócio fica na Gold, e o DAX só agrega.
+4. **Valido com a área** antes de publicar, registro as decisões e treino quem usa.
+
+📍 Brasil · 100% remoto · Português nativo, inglês avançado na leitura e escrita técnica · Tecnólogo em Análise e Desenvolvimento de Sistemas
