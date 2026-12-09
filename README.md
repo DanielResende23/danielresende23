@@ -24,7 +24,7 @@ Construo soluções de dados de ponta a ponta: **pipelines e Lakehouse** em arqu
 | ⚡ Refresh de **3 horas para 15 minutos** | DAX Studio, remodelagem e atualização incremental |
 | 🤖 Entregas de **3 dias para 20 minutos** | framework com IA que gera projetos Power BI padronizados |
 | 🔁 **Mais de 30 relatórios migrados** | de Excel, Tableau e Looker para o Power BI, com reconciliação dos números |
-| 🎓 Projeto de educação com **123 de 124 indicadores homologados** | Databricks e Power BI, captação, matrícula e retenção de uma pós-graduação online |
+| 🎓 **Projeto de cliente** em educação com **123 de 124 indicadores homologados** | Databricks e Power BI para captação, matrícula e retenção de uma pós-graduação online (trabalho para cliente, não é o repositório público edu-analytics-medallion) |
 | 👥 **Mais de 50 usuários treinados** | Power BI, Copilot e automações |
 | 🏆 **Bicampeão** do desafio de Power BI da Xperiun | data storytelling |
 
@@ -36,14 +36,14 @@ Série **Além do Dashboard**: cada projeto parte de um problema de negócio, us
 
 | Projeto | O problema | Stack |
 |---|---|---|
+| [**nc-ocorrencias**](https://github.com/DanielResende23/nc-ocorrencias) | Onde cada ocorrência de entrega é aberta, tratada e respondida | Power Apps, Dataverse, Power Automate |
 | [**edu-analytics-medallion**](https://github.com/DanielResende23/edu-analytics-medallion) | Educação, da captação à evasão: quais sinais do 1º mês antecipam a saída do aluno | dbt, BigQuery, DuckDB, Airflow, Power BI (PBIP/TMDL), GitHub Actions |
 | [**fabric-lakehouse-medallion**](https://github.com/DanielResende23/fabric-lakehouse-medallion) | Quanto um marketplace perde com cancelamento, falta de estoque e atraso | Microsoft Fabric, PySpark, Delta, Direct Lake, deployment pipelines |
-| [**databricks-delta-unity-catalog**](https://github.com/DanielResende23/databricks-delta-unity-catalog) | Pipeline incremental de 3 a 4 milhões de corridas por mês, com portão de qualidade | Databricks, Lakeflow, Auto Loader, Unity Catalog, Asset Bundles |
+| [**databricks-delta-unity-catalog**](https://github.com/DanielResende23/databricks-delta-unity-catalog) | Pipeline incremental com 15 mi de corridas na tabela fato, com portão de qualidade | Databricks, Lakeflow, Auto Loader, Unity Catalog, Asset Bundles |
 | [**semantic-model-ai-agent**](https://github.com/DanielResende23/semantic-model-ai-agent) | Detectar a semana em que a perda saiu do padrão e alertar quem age | Fabric, modelo AI-ready, Data Agent, Copilot, Teams |
 | [**dbt-marketing-analytics**](https://github.com/DanielResende23/dbt-marketing-analytics) | ROAS confiável a partir dos exports brutos de mídia e CRM | dbt, DuckDB, Google Ads, Meta Ads, GA4, CRM |
 | [**cx-performance-analytics**](https://github.com/DanielResende23/cx-performance-analytics) | Weekly review de atendimento: causa raiz, forecast e capacity | SQL (DuckDB), Python, forecast com backtest |
 | [**kpi-rag-agent**](https://github.com/DanielResende23/kpi-rag-agent) | Agente que responde a liderança com o número e a fonte | Python, RAG, SQL, Gemini e OpenAI |
-| [**nc-ocorrencias**](https://github.com/DanielResende23/nc-ocorrencias) | Onde cada ocorrência de entrega é aberta, tratada e respondida | Power Apps, Dataverse, Power Automate |
 
 Dashboards, cases e o passo a passo de cada projeto estão no [**portfólio**](https://danielresende23.github.io/Portfolio/).
 
